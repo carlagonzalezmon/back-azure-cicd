@@ -10,7 +10,7 @@ app.get('/', (req, res) => {
     mensaje: 'Backend desplegado automáticamente en Azure con GitHub Actions',
     curso: 'Infraestructura y Cómputo en la Nube',
     autor: 'Carla Gonzalez Montarelo',
-    version: '2.0',
+    version: '3.0',
     hora_servidor: new Date().toISOString()
   });
 });
